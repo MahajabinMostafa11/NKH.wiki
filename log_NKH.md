@@ -2,7 +2,7 @@
 type: index
 up: "[[Home_NKH]]"
 created: "2026-08-17"
-timestamp: "2026-08-18T02:22:32Z"
+timestamp: "2026-08-18T02:44:56Z"
 ---
 
 # Log — NKH
@@ -39,3 +39,12 @@ Chronological record of wiki activity.
 - Created [Treatment and Management of NKH](Treatment-and-Management-of-NKH) (concept) — sodium benzoate + dextromethorphan regimen, NMDA-receptor mechanistic rationale, sibling-pair timing-outcome evidence (well-supported: 72-83 corpus hits on benzoate/dextromethorphan)
 - Retrofitted `source: "[[Publications-NKH-Corpus]]"` onto the 5 existing genetics/clinical pages and added reciprocal links; reciprocity re-checked at 0 violations across 7 content pages
 - Updated Home_NKH.md (new Sources category, Treatment added to Clinical) and index_NKH.md catalog
+
+## [2026-08-18] ingest | GLYT1 Encephalopathy (SLC6A9) promoted to third confirmed subtype
+- by: Mahajabin Mostafa via claude-code
+- Investigated candidate genes (GCSH, SLC6A9, LIAS, BOLA3, GLRX5) for confirmed OMIM/MONDO entries via causal gene-disease association edges (`/v3/api/association?subject=<HGNC id>`), not just disease-name search
+- SLC6A9 -> MONDO:0015010, OMIM's own "atypical glycine encephalopathy" (exact xref OMIM:617301, not deprecated) — confirmed by the user and promoted: created [GLYT1 Encephalopathy (SLC6A9)](GLYT1-Encephalopathy-SLC6A9) (entity, `mondo: MONDO:0015010`), a `related:` (not `concept:`) edge to Glycine Cleavage System since it's a transporter defect, not an enzyme-complex defect
+- GCSH -> MONDO:0957382 ("multiple mitochondrial dysfunctions syndrome 7", exact synonym "GCSH-related glycine encephalopathy", exact xref OMIM:620423, not deprecated) is real and supersedes this wiki's original "reclassified as VUS" premise — but per the user's explicit decision, held as candidate rather than promoted, since OMIM's MMDS nomenclature (not "glycine encephalopathy 3") signals a distinct nosological category; documented in Emerging-and-Candidate-Genetic-Causes.md for future reconsideration
+- LIAS/BOLA3/GLRX5 each resolved to their own confirmed OMIM entry, none classified as glycine-encephalopathy subtypes — confirms they stay prose-only in the variant-NKH section
+- Home_NKH.md mondo: list now has 3 entries; SCHEMA_NKH.md's MONDO Grounding section updated with the causal-edge verification method and the "confirmed entry is necessary but not sufficient for promotion" principle from the GCSH/SLC6A9 split decision
+- Retrofitted cross-references across GCE1-GLDC, GCE2-AMT, Glycine-Cleavage-System, Publications-NKH-Corpus; reciprocity re-checked at 0 violations across 8 content pages
