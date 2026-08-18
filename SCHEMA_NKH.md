@@ -1,6 +1,8 @@
 ---
 type: reference
 up: "[[Home_NKH]]"
+created: "2026-08-17"
+timestamp: "2026-08-18T02:16:28Z"
 ---
 
 # Wiki Schema — NKH
@@ -46,12 +48,15 @@ tags: [topic-a, topic-b]
 **Required fields**:
 - `type:` — what kind of page this is (use `untyped` if unsure)
 - `up:` — parent page in the hierarchy (usually a category page or index)
+- `created:` — the page's original creation date (`YYYY-MM-DD`)
+- `timestamp:` — OKF-conformant last-edit datetime (UTC, `YYYY-MM-DDTHH:MM:SSZ`)
 
 **Optional typed edges** (add when the relationship is clear):
 - `source:` — literature or raw source this page summarizes
 - `extends:` — concept or page this builds upon
 - `supports:` / `criticizes:` — claim or page this provides evidence for or against
 - `related:` — lateral connection (prefer specific edges above when possible)
+- `mondo:` — MONDO ontology grounding for a disease/condition page (see [MONDO Grounding](#mondo-grounding) below)
 
 **Rules**:
 - Every page gets frontmatter — no exceptions
@@ -59,6 +64,21 @@ tags: [topic-a, topic-b]
 - Cross-references in frontmatter use `[[Page-Name]]` wikilink format for Obsidian compatibility
 - Cross-references in body text use `[Display](Page-Name)` format for GitHub wiki compatibility
 - The frontmatter feeds the knowledge graph pipeline for SPARQL queries
+- `created:` is set once, at page creation, and never updated afterward
+- `timestamp:` is the OKF-conformant edit-tracking field (this project has no separate `modified:` field) — update it on every substantive edit
+
+## MONDO Grounding
+
+Disease/condition pages ground themselves in [MONDO](https://monarchinitiative.org) via the `mondo:` frontmatter field. Verify every id against the live Monarch API (or `https://monarchinitiative.org/OMIM:<id>`) before using it — confirm it is not deprecated and that any OMIM cross-reference is exact, not a phenotypic-series (`OMIMPS:`) umbrella match.
+
+- **`mondo:` as a LIST** — on [Home_NKH](Home_NKH), which spans the whole clinical presentation. Nonketotic hyperglycinemia (glycine encephalopathy) has two genetically distinct causes — `GLDC` and `AMT` — so Home's `mondo:` list carries both:
+  ```yaml
+  mondo:
+    - "MONDO:0958179"   # GCE1, GLDC
+    - "MONDO:0958192"   # GCE2, AMT
+  ```
+- **`mondo:` as a SINGLE value** — on an individual subtype-specific page (a GCE1 or GCE2 page), once ingest creates one. That page carries only the one id matching its subtype, not the full list.
+- Do not assign a `mondo:` id to a candidate/emerging gene (e.g. `GCSH`, `SLC6A9`) unless independently confirmed live against Monarch — note such candidates in prose instead.
 
 ## Page types
 
@@ -206,7 +226,7 @@ When new sources, experiments, or milestones arrive:
 
 1. Read the source material
 2. Discuss key takeaways with the user
-3. Create new pages or update existing ones (with frontmatter)
+3. Create new pages or update existing ones (with frontmatter). For any EXISTING page whose content changes, set `timestamp:` to the current UTC datetime (`date -u +%Y-%m-%dT%H:%M:%SZ`).
 4. Update cross-references on all affected pages
 5. Update `index_NKH.md`
 6. Append to `log_NKH.md`
