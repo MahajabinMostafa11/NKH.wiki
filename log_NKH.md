@@ -2,7 +2,7 @@
 type: index
 up: "[[Home_NKH]]"
 created: "2026-08-17"
-timestamp: "2026-08-18T02:44:56Z"
+timestamp: "2026-08-18T02:56:05Z"
 ---
 
 # Log — NKH
@@ -48,3 +48,10 @@ Chronological record of wiki activity.
 - LIAS/BOLA3/GLRX5 each resolved to their own confirmed OMIM entry, none classified as glycine-encephalopathy subtypes — confirms they stay prose-only in the variant-NKH section
 - Home_NKH.md mondo: list now has 3 entries; SCHEMA_NKH.md's MONDO Grounding section updated with the causal-edge verification method and the "confirmed entry is necessary but not sufficient for promotion" principle from the GCSH/SLC6A9 split decision
 - Retrofitted cross-references across GCE1-GLDC, GCE2-AMT, Glycine-Cleavage-System, Publications-NKH-Corpus; reciprocity re-checked at 0 violations across 8 content pages
+
+## [2026-08-18] ingest | Diagnosis of NKH
+- by: Mahajabin Mostafa via claude-code
+- Surveyed the corpus for concepts with real depth not yet covered by an existing page; recommended Diagnosis of NKH (strong: laboratory/prenatal/EEG/MRS/epidemiology material scattered as asides) over weaker candidates (epidemiology alone, ketogenic diet, animal models) that were folded into existing pages or held back instead — confirmed with the user before building
+- Created [Diagnosis of NKH](Diagnosis-of-NKH) (concept): biochemical diagnosis (CSF/plasma glycine ratio, enzymatic liver assay, PMID:11592811), EEG burst-suppression (PMID:583064), MRS neuroimaging (PMID:12149509), molecular diagnosis, prenatal diagnosis via chorionic villi (PMID:2308039), differential diagnosis, epidemiology (Finnish GLDC founder mutation PMID:1634607; BC incidence study PMID:10617747 — the single most-cited paper in the corpus, previously unused anywhere in the wiki), and prognostic biomarkers at diagnosis (PMID:22002442)
+- Cross-linked into GCE1-GLDC, GCE2-AMT, GLYT1-Encephalopathy-SLC6A9, Glycine-Cleavage-System, Clinical-Phenotypes-of-NKH, Treatment-and-Management-of-NKH, Publications-NKH-Corpus; reciprocity re-checked at 0 violations across 9 content pages
+- Updated Home_NKH.md and index_NKH.md Clinical category
