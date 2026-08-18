@@ -21,3 +21,12 @@ Chronological record of wiki activity.
 - Added `created:`/`timestamp:` OKF-conformant fields to Required Fields and to the Ingest checklist (step 3)
 - scripts/kg/local-context.jsonld + build-graph.py: merge local JSON-LD context (MONDO prefix, mondo edge, timestamp -> dcterms:date) into the fetched context before graph extraction
 - wiki/init-wiki.sh and scripts/adopt.sh: added --mondo flag support for future wiki bootstraps
+
+## [2026-08-17] ingest | Genetic causes of NKH (GLDC, AMT) from publications_nkh.json
+- by: Mahajabin Mostafa via claude-code
+- Source: raw sources/publications_nkh.json (864 publications)
+- Created [Glycine Cleavage System](Glycine-Cleavage-System) (concept) — the shared P/T/H/L-protein enzyme complex
+- Created [GCE1 (GLDC)](GCE1-GLDC) (entity, `mondo: MONDO:0958179`) and [GCE2 (AMT)](GCE2-AMT) (entity, `mondo: MONDO:0958192`)
+- Created [Clinical Phenotypes of NKH](Clinical-Phenotypes-of-NKH) (concept) — neonatal/infantile/late-onset spectrum shared across both subtypes
+- Created [Emerging and Candidate Genetic Causes](Emerging-and-Candidate-Genetic-Causes) (concept) — GCSH (no confirmed mutations found in the largest screen; consistent with its reclassification to VUS), SLC6A9/GLYT1 encephalopathy (distinct transporter mechanism), and variant-NKH (LIAS/BOLA3/GLRX5) — none given a `mondo:` id per the confirmation bar in SCHEMA
+- Updated Home_NKH.md with a real project summary and Genetics/Clinical categories; updated index_NKH.md catalog
