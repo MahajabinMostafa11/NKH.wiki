@@ -4,7 +4,7 @@ up: "[[Home_NKH]]"
 concept: "[[Glycine-Cleavage-System]]"
 source: "[[Publications-NKH-Corpus]]"
 created: "2026-08-17"
-timestamp: "2026-08-18T02:30:18Z"
+timestamp: "2026-08-18T02:56:05Z"
 ---
 
 # Clinical Phenotypes of NKH
@@ -37,5 +37,6 @@ NKH is the most common metabolic cause of early myoclonic encephalopathy (EME) â
 - [GCE1 (GLDC)](GCE1-GLDC)
 - [GCE2 (AMT)](GCE2-AMT)
 - [Glycine Cleavage System](Glycine-Cleavage-System)
+- [Diagnosis of NKH](Diagnosis-of-NKH)
 - [Treatment and Management of NKH](Treatment-and-Management-of-NKH)
 - [Publications NKH Corpus](Publications-NKH-Corpus)

@@ -2,12 +2,12 @@
 type: source-summary
 up: "[[Home_NKH]]"
 created: "2026-08-17"
-timestamp: "2026-08-18T02:44:56Z"
+timestamp: "2026-08-18T02:56:05Z"
 ---
 
 # Publications NKH Corpus
 
-Raw literature corpus at `raw sources/publications_nkh.json` — the empirical source for every claim on [GCE1 (GLDC)](GCE1-GLDC), [GCE2 (AMT)](GCE2-AMT), [GLYT1 Encephalopathy (SLC6A9)](GLYT1-Encephalopathy-SLC6A9), [Glycine Cleavage System](Glycine-Cleavage-System), [Clinical Phenotypes of NKH](Clinical-Phenotypes-of-NKH), [Emerging and Candidate Genetic Causes](Emerging-and-Candidate-Genetic-Causes), and [Treatment and Management of NKH](Treatment-and-Management-of-NKH).
+Raw literature corpus at `raw sources/publications_nkh.json` — the empirical source for every claim on [GCE1 (GLDC)](GCE1-GLDC), [GCE2 (AMT)](GCE2-AMT), [GLYT1 Encephalopathy (SLC6A9)](GLYT1-Encephalopathy-SLC6A9), [Glycine Cleavage System](Glycine-Cleavage-System), [Clinical Phenotypes of NKH](Clinical-Phenotypes-of-NKH), [Diagnosis of NKH](Diagnosis-of-NKH), [Emerging and Candidate Genetic Causes](Emerging-and-Candidate-Genetic-Causes), and [Treatment and Management of NKH](Treatment-and-Management-of-NKH).
 
 ## Scope
 
@@ -47,5 +47,6 @@ Ingest passes select records by relevance (gene-name matching in title/abstract,
 - [GLYT1 Encephalopathy (SLC6A9)](GLYT1-Encephalopathy-SLC6A9)
 - [Glycine Cleavage System](Glycine-Cleavage-System)
 - [Clinical Phenotypes of NKH](Clinical-Phenotypes-of-NKH)
+- [Diagnosis of NKH](Diagnosis-of-NKH)
 - [Emerging and Candidate Genetic Causes](Emerging-and-Candidate-Genetic-Causes)
 - [Treatment and Management of NKH](Treatment-and-Management-of-NKH)

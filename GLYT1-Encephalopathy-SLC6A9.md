@@ -5,7 +5,7 @@ related: "[[Glycine-Cleavage-System]]"
 mondo: "MONDO:0015010"
 source: "[[Publications-NKH-Corpus]]"
 created: "2026-08-18"
-timestamp: "2026-08-18T02:44:56Z"
+timestamp: "2026-08-18T02:56:05Z"
 ---
 
 # GLYT1 Encephalopathy (SLC6A9)
@@ -33,4 +33,5 @@ CSF glycine elevation in GLYT1 encephalopathy tends to be milder than in classic
 - [GCE1 (GLDC)](GCE1-GLDC)
 - [GCE2 (AMT)](GCE2-AMT)
 - [Emerging and Candidate Genetic Causes](Emerging-and-Candidate-Genetic-Causes) — remaining candidates without a confirmed mondo: id (GCSH, variant-NKH genes)
+- [Diagnosis of NKH](Diagnosis-of-NKH)
 - [Publications NKH Corpus](Publications-NKH-Corpus)

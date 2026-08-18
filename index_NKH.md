@@ -2,7 +2,7 @@
 type: index
 up: "[[Home_NKH]]"
 created: "2026-08-17"
-timestamp: "2026-08-18T02:44:56Z"
+timestamp: "2026-08-18T02:56:05Z"
 ---
 
 # Index — NKH
@@ -23,6 +23,7 @@ Catalog of all wiki pages, organized by category.
 
 ## Clinical
 - [Clinical Phenotypes of NKH](Clinical-Phenotypes-of-NKH) — neonatal, infantile, and late-onset forms shared across both genetic subtypes
+- [Diagnosis of NKH](Diagnosis-of-NKH) — biochemical (CSF/plasma glycine ratio, enzymatic assay), EEG, MRS, molecular, prenatal diagnosis, differential diagnosis, epidemiology, prognostic biomarkers
 - [Treatment and Management of NKH](Treatment-and-Management-of-NKH) — sodium benzoate + dextromethorphan (NMDA-blockade) regimen, mechanistic rationale, timing-outcome evidence
 
 ## Sources

@@ -4,7 +4,7 @@ up: "[[Home_NKH]]"
 concept: "[[Glycine-Cleavage-System]]"
 source: "[[Publications-NKH-Corpus]]"
 created: "2026-08-17"
-timestamp: "2026-08-18T02:30:18Z"
+timestamp: "2026-08-18T02:56:05Z"
 ---
 
 # Treatment and Management of NKH
@@ -34,4 +34,5 @@ A 2016 sibling-pair study is the clearest evidence that timing matters: comparin
 - [Clinical Phenotypes of NKH](Clinical-Phenotypes-of-NKH) — the severity spectrum outcomes are measured against
 - [GCE1 (GLDC)](GCE1-GLDC)
 - [GCE2 (AMT)](GCE2-AMT)
+- [Diagnosis of NKH](Diagnosis-of-NKH)
 - [Publications NKH Corpus](Publications-NKH-Corpus)
