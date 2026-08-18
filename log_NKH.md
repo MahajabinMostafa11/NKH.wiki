@@ -30,3 +30,12 @@ Chronological record of wiki activity.
 - Created [Clinical Phenotypes of NKH](Clinical-Phenotypes-of-NKH) (concept) — neonatal/infantile/late-onset spectrum shared across both subtypes
 - Created [Emerging and Candidate Genetic Causes](Emerging-and-Candidate-Genetic-Causes) (concept) — GCSH (no confirmed mutations found in the largest screen; consistent with its reclassification to VUS), SLC6A9/GLYT1 encephalopathy (distinct transporter mechanism), and variant-NKH (LIAS/BOLA3/GLRX5) — none given a `mondo:` id per the confirmation bar in SCHEMA
 - Updated Home_NKH.md with a real project summary and Genetics/Clinical categories; updated index_NKH.md catalog
+
+## [2026-08-17] lint | Wiki health check + Publications NKH Corpus and Treatment pages
+- by: Mahajabin Mostafa via claude-code
+- Ran full lint checklist: 0 reciprocity violations (`scripts/wiki-reciprocity.py`), no orphan pages, no genuine dead links (two false positives were SCHEMA_NKH's own template examples), no missing frontmatter, no `type: untyped` pages, no index gaps, naming convention and special-file integrity all clean
+- One real gap found: no source-summary page for `raw sources/publications_nkh.json` despite every genetics/clinical page tracing claims back to it
+- Created [Publications NKH Corpus](Publications-NKH-Corpus) (source-summary) — provenance, composition (864 records, 1968-2026, PubMed/WoS/Google Scholar overlap), and per-record field documentation
+- Created [Treatment and Management of NKH](Treatment-and-Management-of-NKH) (concept) — sodium benzoate + dextromethorphan regimen, NMDA-receptor mechanistic rationale, sibling-pair timing-outcome evidence (well-supported: 72-83 corpus hits on benzoate/dextromethorphan)
+- Retrofitted `source: "[[Publications-NKH-Corpus]]"` onto the 5 existing genetics/clinical pages and added reciprocal links; reciprocity re-checked at 0 violations across 7 content pages
+- Updated Home_NKH.md (new Sources category, Treatment added to Clinical) and index_NKH.md catalog
