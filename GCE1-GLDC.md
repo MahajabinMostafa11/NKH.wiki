@@ -5,7 +5,7 @@ concept: "[[Glycine-Cleavage-System]]"
 mondo: "MONDO:0958179"
 source: "[[Publications-NKH-Corpus]]"
 created: "2026-08-17"
-timestamp: "2026-08-18T02:30:18Z"
+timestamp: "2026-08-18T02:44:56Z"
 ---
 
 # Glycine Encephalopathy 1 (GCE1 / GLDC)
@@ -27,6 +27,7 @@ Presentation spans neonatal, infantile, and late-onset (atypical) forms, with th
 
 - [Glycine Cleavage System](Glycine-Cleavage-System) — the shared enzyme complex
 - [Glycine Encephalopathy 2 (AMT)](GCE2-AMT) — the other confirmed genetic cause
+- [GLYT1 Encephalopathy (SLC6A9)](GLYT1-Encephalopathy-SLC6A9) — a differential when GLDC/AMT sequencing is negative
 - [Clinical Phenotypes of NKH](Clinical-Phenotypes-of-NKH)
 - [Emerging and Candidate Genetic Causes](Emerging-and-Candidate-Genetic-Causes)
 - [Treatment and Management of NKH](Treatment-and-Management-of-NKH)

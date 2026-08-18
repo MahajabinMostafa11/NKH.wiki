@@ -2,7 +2,7 @@
 type: index
 up: "[[Home_NKH]]"
 created: "2026-08-17"
-timestamp: "2026-08-18T02:30:18Z"
+timestamp: "2026-08-18T02:44:56Z"
 ---
 
 # Index — NKH
@@ -18,7 +18,8 @@ Catalog of all wiki pages, organized by category.
 - [Glycine Cleavage System](Glycine-Cleavage-System) — the shared mitochondrial enzyme complex (P/T/H/L proteins) whose deficiency causes NKH
 - [GCE1 (GLDC)](GCE1-GLDC) — glycine encephalopathy 1, the more common confirmed cause (`mondo: MONDO:0958179`)
 - [GCE2 (AMT)](GCE2-AMT) — glycine encephalopathy 2, the second confirmed cause (`mondo: MONDO:0958192`)
-- [Emerging and Candidate Genetic Causes](Emerging-and-Candidate-Genetic-Causes) — GCSH, SLC6A9/GLYT1 encephalopathy, and variant-NKH (LIAS/BOLA3/GLRX5) — noted in prose, no confirmed mondo: id
+- [GLYT1 Encephalopathy (SLC6A9)](GLYT1-Encephalopathy-SLC6A9) — a confirmed cause outside the glycine cleavage system, OMIM's "atypical glycine encephalopathy" (`mondo: MONDO:0015010`)
+- [Emerging and Candidate Genetic Causes](Emerging-and-Candidate-Genetic-Causes) — GCSH and variant-NKH (LIAS/BOLA3/GLRX5) — noted in prose, no confirmed mondo: id
 
 ## Clinical
 - [Clinical Phenotypes of NKH](Clinical-Phenotypes-of-NKH) — neonatal, infantile, and late-onset forms shared across both genetic subtypes

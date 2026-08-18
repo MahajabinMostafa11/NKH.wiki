@@ -2,7 +2,7 @@
 type: reference
 up: "[[Home_NKH]]"
 created: "2026-08-17"
-timestamp: "2026-08-18T02:16:28Z"
+timestamp: "2026-08-18T02:44:56Z"
 ---
 
 # Wiki Schema — NKH
@@ -69,16 +69,18 @@ tags: [topic-a, topic-b]
 
 ## MONDO Grounding
 
-Disease/condition pages ground themselves in [MONDO](https://monarchinitiative.org) via the `mondo:` frontmatter field. Verify every id against the live Monarch API (or `https://monarchinitiative.org/OMIM:<id>`) before using it — confirm it is not deprecated and that any OMIM cross-reference is exact, not a phenotypic-series (`OMIMPS:`) umbrella match.
+Disease/condition pages ground themselves in [MONDO](https://monarchinitiative.org) via the `mondo:` frontmatter field. Verify every id against the live Monarch API (or `https://monarchinitiative.org/OMIM:<id>`) before using it — confirm it is not deprecated and that any OMIM cross-reference is exact, not a phenotypic-series (`OMIMPS:`) umbrella match. When a candidate gene's status is unclear, check the gene's own causal-association edges (`/v3/api/association?subject=<HGNC id>&category=biolink:CausalGeneToDiseaseAssociation`) rather than only searching disease names — this is how the SLC6A9 and GCSH findings below were surfaced; a disease-name search alone had missed them.
 
-- **`mondo:` as a LIST** — on [Home_NKH](Home_NKH), which spans the whole clinical presentation. Nonketotic hyperglycinemia (glycine encephalopathy) has two genetically distinct causes — `GLDC` and `AMT` — so Home's `mondo:` list carries both:
+- **`mondo:` as a LIST** — on [Home_NKH](Home_NKH), which spans the whole clinical presentation. As of 2026-08-18 this wiki tracks three confirmed genetically distinct causes:
   ```yaml
   mondo:
     - "MONDO:0958179"   # GCE1, GLDC
     - "MONDO:0958192"   # GCE2, AMT
+    - "MONDO:0015010"   # GLYT1 encephalopathy, SLC6A9
   ```
-- **`mondo:` as a SINGLE value** — on an individual subtype-specific page (a GCE1 or GCE2 page), once ingest creates one. That page carries only the one id matching its subtype, not the full list.
-- Do not assign a `mondo:` id to a candidate/emerging gene (e.g. `GCSH`, `SLC6A9`) unless independently confirmed live against Monarch — note such candidates in prose instead.
+- **`mondo:` as a SINGLE value** — on an individual subtype-specific page ([GCE1-GLDC](GCE1-GLDC), [GCE2-AMT](GCE2-AMT), [GLYT1-Encephalopathy-SLC6A9](GLYT1-Encephalopathy-SLC6A9)). That page carries only the one id matching its subtype, not the full list.
+- Do not assign a `mondo:` id to a candidate/emerging gene unless independently confirmed live against Monarch — note such candidates in prose instead (see [Emerging and Candidate Genetic Causes](Emerging-and-Candidate-Genetic-Causes)).
+- **A confirmed, non-deprecated MONDO/OMIM entry is necessary but not sufficient for promotion.** `GCSH` has one (`MONDO:0957382` / `OMIM:620423`, OMIM-sourced causal edge) but was deliberately held as a candidate (2026-08-18 decision) because OMIM's own nomenclature classifies it as "multiple mitochondrial dysfunctions syndrome," not a numbered glycine encephalopathy — a nosological signal, not just a naming quirk. `SLC6A9` was promoted because OMIM named its entry "atypical glycine encephalopathy" directly. When a gene's confirmed entry is ambiguous this way, surface it to the user rather than deciding unilaterally — this is a judgment call, not a mechanical check.
 
 ## Page types
 
