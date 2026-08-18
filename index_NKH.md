@@ -2,7 +2,7 @@
 type: index
 up: "[[Home_NKH]]"
 created: "2026-08-17"
-timestamp: "2026-08-18T02:22:32Z"
+timestamp: "2026-08-18T02:30:18Z"
 ---
 
 # Index — NKH
@@ -22,3 +22,7 @@ Catalog of all wiki pages, organized by category.
 
 ## Clinical
 - [Clinical Phenotypes of NKH](Clinical-Phenotypes-of-NKH) — neonatal, infantile, and late-onset forms shared across both genetic subtypes
+- [Treatment and Management of NKH](Treatment-and-Management-of-NKH) — sodium benzoate + dextromethorphan (NMDA-blockade) regimen, mechanistic rationale, timing-outcome evidence
+
+## Sources
+- [Publications NKH Corpus](Publications-NKH-Corpus) — source-summary of the 864-record raw literature corpus (`raw sources/publications_nkh.json`)

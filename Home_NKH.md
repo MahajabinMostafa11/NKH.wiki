@@ -5,7 +5,7 @@ mondo:
   - "MONDO:0958179"   # GCE1, GLDC
   - "MONDO:0958192"   # GCE2, AMT
 created: "2026-08-17"
-timestamp: "2026-08-18T02:22:32Z"
+timestamp: "2026-08-18T02:30:18Z"
 ---
 
 # NKH
@@ -27,6 +27,10 @@ Wiki for nonketotic hyperglycinemia (NKH, also called glycine encephalopathy) �
 
 ### Clinical
 - [Clinical Phenotypes of NKH](Clinical-Phenotypes-of-NKH) — neonatal, infantile, and late-onset forms, shared across both genetic subtypes
+- [Treatment and Management of NKH](Treatment-and-Management-of-NKH) — sodium benzoate + NMDA-blockade regimen, shared across both genetic subtypes
+
+### Sources
+- [Publications NKH Corpus](Publications-NKH-Corpus) — the 864-record literature corpus this wiki's genetics and clinical pages are built from
 
 ## Getting Started
 

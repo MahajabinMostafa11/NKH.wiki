@@ -3,8 +3,9 @@ type: entity
 up: "[[Home_NKH]]"
 concept: "[[Glycine-Cleavage-System]]"
 mondo: "MONDO:0958179"
+source: "[[Publications-NKH-Corpus]]"
 created: "2026-08-17"
-timestamp: "2026-08-18T02:22:32Z"
+timestamp: "2026-08-18T02:30:18Z"
 ---
 
 # Glycine Encephalopathy 1 (GCE1 / GLDC)
@@ -28,3 +29,5 @@ Presentation spans neonatal, infantile, and late-onset (atypical) forms, with th
 - [Glycine Encephalopathy 2 (AMT)](GCE2-AMT) — the other confirmed genetic cause
 - [Clinical Phenotypes of NKH](Clinical-Phenotypes-of-NKH)
 - [Emerging and Candidate Genetic Causes](Emerging-and-Candidate-Genetic-Causes)
+- [Treatment and Management of NKH](Treatment-and-Management-of-NKH)
+- [Publications NKH Corpus](Publications-NKH-Corpus)

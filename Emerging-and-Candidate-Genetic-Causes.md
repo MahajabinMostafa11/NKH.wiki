@@ -2,8 +2,9 @@
 type: concept
 up: "[[Home_NKH]]"
 concept: "[[Glycine-Cleavage-System]]"
+source: "[[Publications-NKH-Corpus]]"
 created: "2026-08-17"
-timestamp: "2026-08-18T02:22:32Z"
+timestamp: "2026-08-18T02:30:18Z"
 ---
 
 # Emerging and Candidate Genetic Causes
@@ -33,3 +34,4 @@ A 2014 study identified patients with the NKH biochemical picture (deficient gly
 - [Glycine Cleavage System](Glycine-Cleavage-System)
 - [GCE1 (GLDC)](GCE1-GLDC)
 - [GCE2 (AMT)](GCE2-AMT)
+- [Publications NKH Corpus](Publications-NKH-Corpus)

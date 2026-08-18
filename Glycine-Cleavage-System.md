@@ -1,8 +1,9 @@
 ---
 type: concept
 up: "[[Home_NKH]]"
+source: "[[Publications-NKH-Corpus]]"
 created: "2026-08-17"
-timestamp: "2026-08-18T02:22:32Z"
+timestamp: "2026-08-18T02:30:18Z"
 ---
 
 # Glycine Cleavage System
@@ -35,3 +36,5 @@ Loss-of-function mutations in the genes encoding the first three components (`GL
 - [GCE2 (AMT)](GCE2-AMT)
 - [Emerging and Candidate Genetic Causes](Emerging-and-Candidate-Genetic-Causes)
 - [Clinical Phenotypes of NKH](Clinical-Phenotypes-of-NKH)
+- [Treatment and Management of NKH](Treatment-and-Management-of-NKH)
+- [Publications NKH Corpus](Publications-NKH-Corpus)
