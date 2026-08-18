@@ -1,6 +1,11 @@
 ---
 type: index
 up: "[[WIKI-INDEX]]"
+mondo:
+  - "MONDO:0958179"   # GCE1, GLDC
+  - "MONDO:0958192"   # GCE2, AMT
+created: "2026-08-17"
+timestamp: "2026-08-18T02:16:28Z"
 ---
 
 # NKH
